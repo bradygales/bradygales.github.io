@@ -11,7 +11,7 @@ redirect_from:
 
 Education
 ======
-* Ph.D in Applied Mathematics, University of Arizona, 2026 (expected)
+* Ph.D in Applied Mathematics, University of Arizona, 2026
 * M.S. in Applied Mathematics, University of Arizona, 2021
 * B.A. in Physics, Wake Forest University, 2019
 * B.S. in Mathematics, Wake Forest University, 2019
@@ -21,9 +21,9 @@ Education
 
 Research experience
 ======
-* Fall 2023-Present: Research Assistant
+* Fall 2023-Fall 2026: Research Assistant
   * University of Arizona
-  * Project: Novel Modeling and Design of Bioelectrochemical Reactor for Reverse Methanogenesis
+  * Project: Novel Modeling and Design of Bioelectrochemical Reactors for Reverse Methanogenesis and Microbial Upgrading
   * Supervisor: Dr. Ingmar Riedel-Kruse
 
 * Spring 2020 - Fall 2021: Research Assistant
@@ -43,6 +43,8 @@ Research experience
 
 Selected Awards and Fellowships
 ========
+* Thesis \& Dissertation Scholarship Award, University of Arizona, 2026
+* NSF Research Software Engineering Bootcamp Travel Award, INTERSECT, Princeton University, 2026
 * NITMB Travel Award, 2025
 * Roots for Resiliance Data Science Scholarship, 2021
 * Starr Travel Grant, Wake Forest University, 2019
