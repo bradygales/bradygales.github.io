@@ -21,7 +21,6 @@ Research
 + **Proposed Designs**
 1. Vertically stratified biofilm with a biological "pseudo membrane". The aerobic biofilm simultaneously shields oxygen from poisoning the anaerobic biofilm and synthesizes a value added product
 ![DL-MEC](/images/fig1_Reactor_image.pdf)
-
 2. Sequentially staged biofilm with a mechanical separator. 
 The longitudinal partitioned reactor mitigates oxygen inhibition at the expense of increasing mass transfer resistance.
 ![LPFR](/images/fig8_LPFR_image.pdf)
