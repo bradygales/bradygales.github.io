@@ -2,7 +2,7 @@
 ---
 title: "Modeling a Microbial Electrochemical Cell for Methane Conversion."
 collection: talks
-type: "Presentation"
+type: "Talk"
 permalink: /talks/ChemECanada
 venue: "Canadian Societies for Chemistry and Chemical Engineering 2026 Conferences and Exhibition"
 date: 2026-05-27
