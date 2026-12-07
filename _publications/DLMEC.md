@@ -1,1 +1,11 @@
+---
+title: "Modeling Aerobic-Anaerobic Microbial Electrolysis Cells for Multi-step Methane Conversion "
+collection: publications
+permalink: /publication/DLMEC
+excerpt: ' The bioconversion of methane by anaerobic methanotrophs has a higher carbon and energy efficiency compared to aerobic processes, suggesting significant potential for producing value-added chemicals and reducing greenhouse gas emissions. However, their practical use still faces many challenges regarding their culturing, genetic manipulation, and integration into multi-species consortia. Here we mathematically model a microbial electrolysis cell (MEC) to study the division of labor inside an anode-attached vertically stratified biofilm, where genetically modified Methanosarcina acetivorans and Escherichia coli perform the anaerobic oxidation of methane (AOM) to acetate followed by the aerobic conversion to 2,3-butanediol, respectively. We find that such a design is theoretically feasible, and we identify minimum biological improvements and operational conditions so that the aerobic layer effectively acts as oxygen-consuming living membrane protecting the anaerobic layer. Considering current biotechnological parameters points to a significant yet feasible need for further microbial engineering to increase the AOM rate. A comparison to a more traditional two-stage reactor at equivalent biomass reveals advantages and drawbacks of both designs, e.g., tradeoffs between peak product yield, reactor volume, and operational complexity. These results inform AOM driven microbial upgrading via aerobic-anaerobic stratified biofilms as well as value-added production via cooperative consortia in general.'
+date: ' ' 
+venue: 'S.B. Gales, E. Howley, R. Sierra-Alvarez, J. Cuello, T.K Wood, I.H Riedel-Kruse, (2026) ``Modeling Aerobic-Anaerobic Microbial Electrochemical Cells for Multi-step Methane Conversion.” bioRxiv 2026.11.18.767373, \textit{Submitted}.'
+paperurl: '[https://proceedings.mlr.press/v151/gales22a.html](https://www.biorxiv.org/content/10.64898/2026.11.18.767373v2)'
+citation: 'SS.B. Gales, E. Howley, R. Sierra-Alvarez, J. Cuello, T.K Wood, I.H Riedel-Kruse, (2026) ``Modeling Aerobic-Anaerobic Microbial Electrochemical Cells for Multi-step Methane Conversion.” bioRxiv 2026.11.18.767373.'
+---
 
