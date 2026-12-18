@@ -13,7 +13,7 @@ My name is Spencer Gales but I prefer Brady. I am an applied mathematician and c
 
 Research Interests
 ======
-Mathematical modeling, computational biology, synthetic biology, bioelectrochemical engineering. 
+My research interests combine applied mathematics, computational biology, bioelectrochemical engineering, transport modeling, and reactor optimization to design microbial and electrochemical systems for chemical conversion.
 
 Research 
 ======
